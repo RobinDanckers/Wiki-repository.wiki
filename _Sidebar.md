@@ -1,4 +1,4 @@
-# **Readme**
+# **Important to know**
 
 * [What is staking?](https://github.com/RobinDanckers/Test-Guide.wiki.git)
 * [Why staking?](https://github.com/RobinDanckers/Test-Guide/wiki/Why-staking%3F)

@@ -1,9 +1,9 @@
 **Readme**
 
 * [What is staking?](https://github.com/RobinDanckers/Test-Guide.wiki.git)
-* [Why should I stake?](
-* [What are the risks of staking?](
-* [How to buy Crypto?](
+* [Why staking?](https://github.com/RobinDanckers/Test-Guide/wiki/Why-staking%3F)
+* [What are the risks of staking?](https://github.com/RobinDanckers/Test-Guide/wiki/What-are-the-risks-of-staking%3F)
+* [How to buy Crypto?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-buy-Crypto%3F)
 
 # How to stake with Keplr?
 

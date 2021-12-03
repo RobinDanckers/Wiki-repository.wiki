@@ -5,12 +5,12 @@
 * [What are the risks of staking?](https://github.com/RobinDanckers/Test-Guide/wiki/What-are-the-risks-of-staking%3F)
 * [How to buy Crypto?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-buy-Crypto%3F)
 
-# How to stake with Keplr?
+## How to stake with Keplr?
 
 * [How to stake OSMO with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F)
 * [How to stake ATOM with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-ATOM-with-Keplr)
 
-## Guides for Windows
-## Guides for Mac
-## Mobile guides
+### Guides for Windows
+### Guides for Mac
+### Mobile guides
 

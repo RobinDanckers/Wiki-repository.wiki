@@ -1,4 +1,4 @@
-# Guide on how to stake OSMO tokens ([Osmosis](https://app.osmosis.zone/)) with Keplr
+# Guide on how to stake ATOM tokens ([Cosmos](https://cosmos.network/)) with Keplr
 
 ### Prerequisites:
 

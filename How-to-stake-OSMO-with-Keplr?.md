@@ -18,6 +18,7 @@ Staking OSMO with Keplr is pretty easy when you follow these few steps:
 
 Which you can easily acces by clicking this link: https://wallet.keplr.app/#/osmosis/stake
 
-file:///C:/Users/Gebruiker/Desktop/Robin/AUDIT.ONE/Guides/Printscreens/OSMO%20stake.png
+![OSMO stake](https://user-images.githubusercontent.com/95366163/144593595-16d4ac58-2322-455e-b147-d47b72a44f80.png)
+
 
 

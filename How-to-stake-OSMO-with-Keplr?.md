@@ -25,6 +25,6 @@ Which you can easily acces by clicking this link: https://wallet.keplr.app/#/osm
 
 You can either do this by scrolling down in the list until you find our logo or you can use the shortcut _"Ctrl + F / Command + F"_ on your keyboard and type in **AUDIT.one**
 
-Once you found it, click **manage** on the right side:
+Once you've found it, click **manage** on the right side:
 
 ![Pick AUDIT one OSMO](https://user-images.githubusercontent.com/95366163/144599353-ca004ea1-e82d-4e2d-ab33-b921fb7f5a3b.png)

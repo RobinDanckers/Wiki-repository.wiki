@@ -1,6 +1,6 @@
 # **Important to know**
 
-* [What is staking?](https://github.com/RobinDanckers/Test-Guide.wiki.git)
+* [What is staking?](https://github.com/RobinDanckers/Test-Guide/wiki/What-is-staking%3F)
 * [Why staking?](https://github.com/RobinDanckers/Test-Guide/wiki/Why-staking%3F)
 * [What are the risks of staking?](https://github.com/RobinDanckers/Test-Guide/wiki/What-are-the-risks-of-staking%3F)
 * [What is a crypto wallet?](https://github.com/RobinDanckers/Test-Guide/wiki/What-is-a-crypto-wallet%3F)

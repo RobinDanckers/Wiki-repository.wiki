@@ -4,10 +4,10 @@
 
 Before continuing with this guide please be sure that:
 
-- **You have a [Keplr wallet](How to create a Keplr wallet)**
-- **You have [OSMO tokens](How to buy OSMO tokens) in your Keplr wallet**
-- **You know what [staking](What is staking?) is.**
-- **You understand [the risks](What are the risks of staking?) involved with staking**
+- **You have a [[Keplr wallet|How to create a Keplr wallet]]**
+- **You have [[OSMO tokens|How to buy OSMO tokens]] in your Keplr wallet**
+- **You know what [[staking|What is staking?]] is.**
+- **You understand [[the risks|What are the risks of staking?]] involved with staking**
 
 ***
 

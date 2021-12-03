@@ -5,4 +5,4 @@ Examples of well-known wallets are:
 * Metamask wallet 
 * Keplr wallet
 * Coinbase wallet
-* Ledger (offline wallet)
+* Ledger (hardware wallet)

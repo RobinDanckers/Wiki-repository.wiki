@@ -23,8 +23,7 @@ Which you can easily acces by clicking this link: https://wallet.keplr.app/#/osm
 
 ### 2.  **Choose AUDIT.one as your validator**
 
-You can either do this by scrolling down in the list until you find our logo.
-Or you can use the shortcut "Control + F / Command +F" on your keyboard and type in **AUDIT.one**
+You can either do this by scrolling down in the list until you find our logo or you can use the shortcut _"Control + F / Command + F"_ on your keyboard and type in **AUDIT.one**
 
 Once you found it, click **manage** on the right side:
 

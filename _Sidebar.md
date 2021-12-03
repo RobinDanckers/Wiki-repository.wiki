@@ -15,7 +15,7 @@
 
 
 
-Guides for Windows
-Guides for Mac
-Mobile guides
+* Guides for Windows
+* Guides for Mac
+* Mobile guides
 

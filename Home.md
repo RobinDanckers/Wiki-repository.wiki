@@ -3,7 +3,7 @@
 Welcome to AUDIT.one's wiki where you can find everything about staking and easy guides to how you can do it yourself.
 
 If you are new to this, we suggest you to read following guides and get familiar with the basics.
-You will see these topics comming back in a lot of guides, so the better you understand them, the easier the guides will be. 
+You will see these topics comming back in a lot of the guides, so the better you understand them, the easier the guides will be. 
 
 - [[What is staking?|https://github.com/RobinDanckers/Test-Guide.wiki]]
 - [[Why should I stake?|https://github.com/RobinDanckers/Test-Guide/wiki/Why-staking%3F]]

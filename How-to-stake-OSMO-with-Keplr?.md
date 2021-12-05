@@ -39,6 +39,7 @@ To proceed, hit **Delegate** on the right bottom.
 
 The next screen that you will see is this one:
 
-![Delegete](https://user-images.githubusercontent.com/95366163/144743087-9457cc93-6ccd-4e52-a461-ea8a2a13f7d8.png)
+![Delegete](https://user-images.githubusercontent.com/95366163/144743112-fc3ed5e4-208c-46b6-8318-2029c33b9b2c.png)
+
 
 

@@ -37,9 +37,16 @@ Want to get more info about this commission fee? Go to [[What is a validators fe
 
 To proceed, hit **Delegate** on the right bottom.
 
-The next screen that you will see is this one:
 
-![Delegete](https://user-images.githubusercontent.com/95366163/144743112-fc3ed5e4-208c-46b6-8318-2029c33b9b2c.png)
+### 3.  **Choose the amount you wish to delegete**
+
+Once you've clicked on delegate, you will see this screen:
+
+![Delegete](https://user-images.githubusercontent.com/95366163/144743188-39607bca-a4fa-4105-9540-75a3ef8b062a.png)
+
+
+
+
 
 
 

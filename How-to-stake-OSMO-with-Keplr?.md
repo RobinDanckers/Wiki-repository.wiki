@@ -44,7 +44,9 @@ Once you've clicked on delegate, you will see this screen:
 
 ![Delegete](https://user-images.githubusercontent.com/95366163/144743188-39607bca-a4fa-4105-9540-75a3ef8b062a.png)
 
+It's important to understand that staking implicates an unbonding period and that you understand what this means.
 
+More info about this unbonding period you can find [[here|What is an unbonding period?]]
 
 
 

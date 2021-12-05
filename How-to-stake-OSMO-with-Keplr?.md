@@ -10,8 +10,7 @@ Before continuing with this guide please be sure that:
 - **You understand [[the risks|What are the risks of staking?]] involved with staking**
 
 ***
-Steps to follow: 
-[1. Go to the Osmomis staking page](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page)
+Steps to follow: <br> [1. Go to the Osmomis staking page](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page)
 
 
 Staking OSMO with Keplr is pretty easy when you follow these few steps:

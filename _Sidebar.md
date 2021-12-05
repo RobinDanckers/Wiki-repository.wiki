@@ -9,7 +9,7 @@
 * [How to buy crypto?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-buy-Crypto%3F)
 
 ## How to stake with Keplr?
-### OSMO
+### [OSMO]()
 * [How to stake OSMO with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F)
 
 ### ATOM

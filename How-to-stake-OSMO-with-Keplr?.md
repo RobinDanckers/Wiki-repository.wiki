@@ -11,7 +11,7 @@ Before continuing with this guide please be sure that:
 
 ***
 Steps to follow: 
-https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page
+[1. Go to the osmosmis staking page](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page)
 
 
 Staking OSMO with Keplr is pretty easy when you follow these few steps:

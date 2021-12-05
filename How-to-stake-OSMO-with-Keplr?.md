@@ -29,8 +29,13 @@ Once you've found it, click **manage** on the right side:
 
 ![Pick AUDIT one OSMO](https://user-images.githubusercontent.com/95366163/144635753-acd8f7c2-923c-414c-83bb-370d34a83241.png)
 
-This screen will pop up and give you some more info about AUDIT.one. To proceed, hit **Delegate** on the right bottom.
+This screen will pop up and give you some more info about AUDIT.one. 
 
 ![Click delegate](https://user-images.githubusercontent.com/95366163/144636564-9345e8c2-37dd-42fc-9a39-ea3d13940fed.png)
 
 Want to get more info about this commission fee? Go to [[What is a validators fee?|What is a validators fee?]]
+
+To proceed, hit **Delegate** on the right bottom.
+
+The next screen that you will see is this one:
+

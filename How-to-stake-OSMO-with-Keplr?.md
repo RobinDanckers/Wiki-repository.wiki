@@ -69,6 +69,7 @@ Make sure to come back to the [[Keplr dashboard|https://wallet.keplr.app/#/dashb
 You can claim your pending rewards by clicking on the **Claim Reward** button in the upper right corner.<br>
 These rewards will be added to your available OSMO balance which you can find on the left under your wallet information.<br>
 
-Or you can go directly to the Keplr web extention to see your progress and claim your pending rewards:
-![Dashboard App](https://user-images.githubusercontent.com/95366163/144886052-2341cbcb-4b95-47aa-b72f-5b3018cb9f86.png)
+Or you can go directly to the Keplr web extention in your browser to see your progress and claim your pending rewards:<br>
+![Dashboard App](https://user-images.githubusercontent.com/95366163/144886384-0b798147-2d36-4788-a261-e15151d30c13.png)
+
 

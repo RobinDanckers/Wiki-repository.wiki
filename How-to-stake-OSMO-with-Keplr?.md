@@ -50,3 +50,5 @@ Once you've clicked on delegate, you will see this screen:
 
 If you don't know what an unbonding period is, we suggest you to first read the guide on [[what is an unbonding period?|What is an unbonding period?]]
 
+Once you understand what it means and you've decided how many tokens you wish to delegate, hit the **Delegate** button on the right.
+

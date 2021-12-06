@@ -14,6 +14,7 @@ Before continuing with this guide please be sure that:
 1. [Go to the **Osmosis staking page**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page)<br>
 2. [Choose **AUDIT.one** as your validator](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#2--choose-auditone-as-your-validator) <br>
 3. [Choose the **amount you wish to delegete**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#3--choose-the-amount-you-wish-to-delegete) <br>
+4. [Sit back and watch your tokens **earn rewards**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#4--sit-back-and-watch-your-tokens-earn-rewards)
 
 ***
 
@@ -52,3 +53,19 @@ If you don't know what an unbonding period is, we suggest you to first read the 
 
 Once you understand what it means and you've decided how many tokens you wish to stake, hit the **Delegate** button on the right.
 
+You will be asked to approve the transaction with your wallet and choose the transaction fee (low, average or high). <br>
+The higher the fee you are willing to pay, the faster the transaction will be completed. [[Why are there transaction fees?|What are transaction fees?]]
+<br>
+
+### **Congratulations!** 
+You have now succesfully staked your OSMO tokens!
+
+
+### 4.  **Sit back and watch your tokens earn rewards**
+
+Make sure to come back to the [[Keplr dashboard|https://wallet.keplr.app/#/dashboard]] to see the status of your delegation:
+
+![Dashboard](https://user-images.githubusercontent.com/95366163/144883216-74020bb8-5a1b-419c-8229-a26c007e51ac.png)
+
+You can claim your pending rewards by clicking on the **Claim Reward** button in the upper right corner.
+These rewards will be added to your available OSMO balance.

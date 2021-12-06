@@ -8,11 +8,11 @@
 * [What is a crypto wallet?](https://github.com/RobinDanckers/Test-Guide/wiki/What-is-a-crypto-wallet%3F)
 * [How to buy crypto?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-buy-Crypto%3F)
 
-## How to stake with Keplr?
-### OSMO
+***
+### [Osmosis](https://app.osmosis.zone/) (OSMO)
 * [How to stake OSMO with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F)
 
-### ATOM
+### [Cosmos](https://cosmos.network/) (ATOM)
 * [How to stake ATOM with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-ATOM-with-Keplr)
 ***
 

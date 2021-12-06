@@ -10,7 +10,8 @@
 
 ***
 ### [Osmosis](https://app.osmosis.zone/) (OSMO)
-* [How to stake OSMO with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F)
+* [How to stake OSMO with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F) Desktop version
+* [How to stake OSMO with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F) Mobile version
 
 ### [Cosmos](https://cosmos.network/) (ATOM)
 * [How to stake ATOM with Keplr?](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-ATOM-with-Keplr)

@@ -45,12 +45,13 @@ To proceed, hit **Delegate** on the right bottom.
 
 Once you've clicked on delegate, you will see this screen:
 
-![Delegete](https://user-images.githubusercontent.com/95366163/144872669-1e00ba83-8298-4561-9dc5-521a8952ec37.png)
+![Delegete](https://user-images.githubusercontent.com/95366163/144872897-94ba9957-a2a7-4907-8e5c-6faaac02c69d.png)
 
 
-It's important to understand that staking implicates an unbonding period and that you understand what this means.
+It's important to understand that staking implicates an **unbonding period** and that you know what this means. <br>
+If this is new for you, we suggest you to read the[[ explanation on unbonding period.|What is an unbonding period?]]
 
-More info about this unbonding period you can find [[here|What is an unbonding period?]]
+
 
 
 

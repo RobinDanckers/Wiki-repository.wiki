@@ -12,10 +12,10 @@ Before continuing with this guide please be sure that:
 
 ***
 ### Staking OSMO with the mobile Keplr app is pretty easy when you follow these few steps: <br> 
-1. [Select the **Osmosis network** in the Keplr mobile app]()<br>
-2. [Choose **AUDIT.one** as your validator]() <br>
-3. [Choose the **amount you wish to delegete**]() <br>
-4. [Sit back and watch your tokens **earn rewards**]()
+1. [Select the **Osmosis network** in the Keplr mobile app](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-(Mobile)#1--select-the-osmosis-network-in-the-keplr-mobile-app)<br>
+2. [Choose **AUDIT.one** as your validator](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-%28Mobile%29/_edit#2--choose-auditone-as-your-validator) <br>
+3. [Choose the **amount you wish to delegete**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-%28Mobile%29/_edit#3--choose-the-amount-you-wish-to-delegete) <br>
+4. [Sit back and watch your tokens **earn rewards**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-%28Mobile%29/_edit#4--sit-back-and-watch-your-tokens-earn-rewards)
 
 ***
 

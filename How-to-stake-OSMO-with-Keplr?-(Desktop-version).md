@@ -11,9 +11,9 @@ Before continuing with this guide please be sure that:
 
 ***
 ### Staking OSMO with Keplr is pretty easy when you follow these few steps: <br> 
-1. **[Go to the Osmosis staking page](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page)** <br>
-2. **[Choose AUDIT.one as your validator](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#2--choose-auditone-as-your-validator)** <br>
-3. **[Choose the amount you wish to delegete](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#3--choose-the-amount-you-wish-to-delegete)** <br>
+1. [Go to the **Osmosis staking page**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F#1--go-to-the-osmosis-staking-page)<br>
+2. [Choose **AUDIT.one** as your validator](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#2--choose-auditone-as-your-validator) <br>
+3. [Choose the **amount you wish to delegete**](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F/_edit#3--choose-the-amount-you-wish-to-delegete) <br>
 
 ***
 
@@ -45,7 +45,8 @@ To proceed, hit **Delegate** on the right bottom.
 
 Once you've clicked on delegate, you will see this screen:
 
-![Delegete](https://user-images.githubusercontent.com/95366163/144743188-39607bca-a4fa-4105-9540-75a3ef8b062a.png)
+![Delegete](https://user-images.githubusercontent.com/95366163/144872669-1e00ba83-8298-4561-9dc5-521a8952ec37.png)
+
 
 It's important to understand that staking implicates an unbonding period and that you understand what this means.
 

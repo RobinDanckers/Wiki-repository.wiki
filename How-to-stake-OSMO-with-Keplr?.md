@@ -37,8 +37,7 @@ This screen will pop up and give you some more info about AUDIT.one.
 
 ![Click delegate](https://user-images.githubusercontent.com/95366163/144636564-9345e8c2-37dd-42fc-9a39-ea3d13940fed.png)
 
-Want to get more info about this commission fee? Go to [[What is a validators fee?|What is a validators fee?]]
-
+Want to get more info about this commission fee? Go to [[What is a validators fee?|What is a validators fee?]] <br>
 To proceed, hit **Delegate** on the right bottom.
 
 
@@ -67,5 +66,9 @@ Make sure to come back to the [[Keplr dashboard|https://wallet.keplr.app/#/dashb
 
 ![Dashboard](https://user-images.githubusercontent.com/95366163/144883216-74020bb8-5a1b-419c-8229-a26c007e51ac.png)
 
-You can claim your pending rewards by clicking on the **Claim Reward** button in the upper right corner.
-These rewards will be added to your available OSMO balance.
+You can claim your pending rewards by clicking on the **Claim Reward** button in the upper right corner.<br>
+These rewards will be added to your available OSMO balance which you can find on the left under your wallet information.<br>
+
+Or you can go directly to the Keplr web extention to see your progress and claim your pending rewards:
+![Dashboard App](https://user-images.githubusercontent.com/95366163/144886052-2341cbcb-4b95-47aa-b72f-5b3018cb9f86.png)
+

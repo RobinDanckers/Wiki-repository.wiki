@@ -45,10 +45,10 @@ To proceed, hit **Delegate** on the right bottom.
 
 Once you've clicked on delegate, you will see this screen:
 
-![Delegete](https://user-images.githubusercontent.com/95366163/144872897-94ba9957-a2a7-4907-8e5c-6faaac02c69d.png)
+![Delegete](https://user-images.githubusercontent.com/95366163/144875117-a95be0c4-388b-4562-9838-fa41fd4f6a54.png)
 
 
 If you don't know what an unbonding period is, we suggest you to first read the guide on [[what is an unbonding period?|What is an unbonding period?]]
 
-Once you understand what it means and you've decided how many tokens you wish to delegate, hit the **Delegate** button on the right.
+Once you understand what it means and you've decided how many tokens you wish to stake, hit the **Delegate** button on the right.
 

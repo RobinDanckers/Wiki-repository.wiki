@@ -35,7 +35,7 @@ To find us, you can either scroll down the list until you find our logo or type 
 ![2](https://user-images.githubusercontent.com/95366163/144902227-4efd57fa-2e28-4c02-97a8-0094cf7f881a.png)
 
 
-Once you've found us, tap to continue. <br>
+Once you've found us, **tap to continue**. <br>
 This screen will pop up and give you some more info about AUDIT.one: <br>
 
 ![Info](https://user-images.githubusercontent.com/95366163/144902637-e9aa2e37-82fc-4802-a457-a5e8ec08b04c.png)
@@ -46,12 +46,14 @@ To proceed, hit the **Stake** button.
 
 ### 3.  **Choose the amount you wish to delegete**
 
-Before you continue to stake, it's very important to understand the concept of an unbonding period.
+Before you continue to stake, it's very important to understand the concept of an **unbonding period**.
 If you don't know what an unbonding period is, we suggest you to first read the guide on [[what is an unbonding period?|What is an unbonding period?]]
 
 Once you understand what it means and you've decided how many tokens you wish to stake, fill in the amount and choose the transaction fee (low, average or high). <br>
 The higher the fee you are willing to pay, the faster the transaction will be completed. [[Why are there transaction fees?|What are transaction fees?]]
 <br>
+
+Hit **stake**, wait for the transaction to be completed and finish of by hitting the **Confirm** button when it't done.<br>
 
 ![3](https://user-images.githubusercontent.com/95366163/144902792-30ad0690-a7c3-4bed-882f-6c9622fd43c2.png)
 
@@ -62,11 +64,16 @@ You have now succesfully staked your OSMO tokens!
 
 ### 4.  **Sit back and watch your tokens earn rewards**
 
-Make sure to go back to the overview to see the status of your delegation:
-
-
+Make sure to go back to the overview to see the status of your delegation and to claim your rewards:<br>
 
 You can claim your pending rewards by clicking on the **Claim** button next to **My rewards**.<br>
 These rewards will be added to your available OSMO balance which you can find above your staked amount.<br>
+
+![Claim](https://user-images.githubusercontent.com/95366163/144909612-45599ef1-6abb-42a4-8b51-eafc971b8a4e.png)
+
+
+
+
+
 
 

@@ -11,8 +11,8 @@
 ***
 ### [Osmosis](https://app.osmosis.zone/) (OSMO)
 * **How to stake OSMO with Keplr?** <br>
-[Desktop version](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F)  <br>
-[Mobile version] (https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-(Mobile))
+[Desktop version](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-(Desktop))  <br>
+[Mobile version](https://github.com/RobinDanckers/Test-Guide/wiki/How-to-stake-OSMO-with-Keplr%3F-(Mobile))
 
 
 ### [Cosmos](https://cosmos.network/) (ATOM)

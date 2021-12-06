@@ -24,14 +24,16 @@ Before continuing with this guide please be sure that:
 Open the Keplr mobile app on your device and select the **Osmosis network** from the available network list.<br>
 You'll get to see an overview of the your current OSMO balance that is on your Keplr wallet. <br>
 
-![1](https://user-images.githubusercontent.com/95366163/144901078-2f118a0a-7e60-41d4-b3d3-56c537328308.png)
-
+![1](https://user-images.githubusercontent.com/95366163/144902190-4d42920b-47b2-4b4e-a93c-b7c48de290e0.png)
 
 
 ### 2.  **Choose AUDIT.one as your validator**
 
-When you've selected the Osmosis network in the app, click on the "Stake" button to see the list of all active validators.
-To find us, you can either scroll down the list until you find our logo or type in **AUDIT.one** in the search bar on top.
+When you've selected the Osmosis network in the app, click on the **"Stake"** button to see the list of all active validators.
+To find us, you can either scroll down the list until you find our logo or type in **AUDIT.one** in the search bar on top. <br>
+
+![2](https://user-images.githubusercontent.com/95366163/144902227-4efd57fa-2e28-4c02-97a8-0094cf7f881a.png)
+
 
 Once you've found us, tap to continue:
 

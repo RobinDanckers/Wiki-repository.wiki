@@ -21,6 +21,10 @@ Before continuing with this guide please be sure that:
 
 ### 1.  **Select the Osmosis network in the Keplr mobile app**
 
+Open the Keplr mobile app on your device and select the **Osmosis network** from the available network list.<br>
+You'll get to see an overview of the your current OSMO balance that is on your Keplr wallet. <br>
+
+![1](https://user-images.githubusercontent.com/95366163/144901078-2f118a0a-7e60-41d4-b3d3-56c537328308.png)
 
 
 
